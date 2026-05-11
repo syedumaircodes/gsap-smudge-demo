@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1,
+h3 {
+  text-transform: uppercase;
+  font-family: Inter, sans-serif;
+  line-height: 0.9;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 3rem;
+  box-sizing: border-box;
+}
+
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navbar a {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #edf2ed;
+  transition: color 0.2s ease;
+}
+
+.navbar a:hover {
+  color: #fff;
+}
+
+.nav-logo {
+  font-family: "Inter", serif;
+  font-size: 1.5rem !important;
+  font-weight: 300 !important;
+  letter-spacing: 0.25em !important;
+  text-transform: uppercase !important;
+  color: #fff !important;
+}
+
+.nav-cta {
+  padding: 0.5rem 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 2px;
+  color: #fff !important;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease !important;
+}
+
+.nav-cta:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+h1 {
+  font-size: clamp(3rem, 15vw, 20rem);
+}
+
+h3 {
+  font-size: clamp(3rem, 5vw, 6rem);
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.hero-foreground,
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+  text-align: center;
+  user-select: none;
+}
+
+.hero-foreground {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  background-color: #f28c28;
+  color: #edf2ed;
+}
+
+.hero-background {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+  background-color: #edf2ed;
+  color: #f28c28;
+  mask: url(#smudge-mask);
+  -webkit-mask: url(#smudge-mask);
+}
+
+.smudge-revealer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
